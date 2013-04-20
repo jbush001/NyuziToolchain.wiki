@@ -63,3 +63,7 @@ It should not, because the operand are not constant:
 * Dies during final code gen: "Use not jointly dominated by defs" in llvm::LiveRangeCalc::findReachingDefs.
 
 ### Implement function call/params/params for this arch.
+
+### Solution for loading large constants (tconstpool?)
+
+### Implement global variables
