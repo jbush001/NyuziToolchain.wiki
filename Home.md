@@ -1,6 +1,6 @@
 To do:
 
-1. Sort
+### Sort
 
 <pre>
 void sort(char *array, int length)
@@ -22,16 +22,17 @@ void sort(char *array, int length)
 }
 </pre>
 
-a. Getting labels with the index -1:
-
+* Getting labels with the index -1:
+<pre>
 	if s0 goto ".LBB0_-1"
-
-b. Why do labels have quotes around them?
-c. Also seeing registers with index -1:
-
+</pre>
+* Why do labels have quotes around them?
+* Also seeing registers with index -1:
+<pre>
 	s0 = s0 + s-1
+</pre>
 
-2. Floating Point Comparision
+### Floating Point Comparision
 
 <pre>
 int max(float a, float b)
@@ -40,8 +41,7 @@ int max(float a, float b)
 }
 </pre>
 
-a. SELECT_CC node gets morphed into LOADCONST:
-
+* SELECT_CC node gets morphed into LOADCONST:
 <pre>
 ISEL: Starting pattern match on root node: 0x7fcf6982ab10: i32 = select_cc 0x7fcf69829410, 0x7fcf69828d10, 0x7fcf69828f10, 0x7fcf6982aa10, 0x7fcf69829610 [ID=17]
 ...
@@ -60,6 +60,6 @@ It should not, because the operand are not constant:
     0x7fcf6982ab10: i32 = select_cc 0x7fcf69829410, 0x7fcf69828d10, 0x7fcf69828f10, 0x7fcf6982aa10, 0x7fcf69829610
 </pre>
 
-b. Dies during final code gen: "Use not jointly dominated by defs" in llvm::LiveRangeCalc::findReachingDefs.
+* Dies during final code gen: "Use not jointly dominated by defs" in llvm::LiveRangeCalc::findReachingDefs.
 
-3. Implement function call/params/params for this arch.
+### Implement function call/params/params for this arch.
