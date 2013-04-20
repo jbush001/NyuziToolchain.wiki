@@ -31,6 +31,15 @@ void sort(char *array, int length)
 <pre>
 	s0 = s0 + s-1
 </pre>
+* When build with O1 or above, ends up being mostly optimized away:
+<pre>
+	s2 = s1 + s-1
+	s3 = s2 < s1
+	if s3 goto ".LBB0_-1"
+	goto ".LBB0_-1"
+	s3 = 0
+	goto ".LBB0_-1"
+</pre>
 
 ### Floating Point Comparision
 
