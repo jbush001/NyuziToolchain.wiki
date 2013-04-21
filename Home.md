@@ -12,21 +12,22 @@ void copy(char *dest, const char *src, int length)
 </pre>
 
 * Basic blocks are being removed erroneously, leaving dangling references:
+
 <pre>
 Removing MBB: BB#2: derived from LLVM BB %for.body
 
 Merging into block: BB#0: derived from LLVM BB %entry
     Live Ins: %S0 %S1 %S2
-	SWi %S29, -4, %S0<kill>; mem:ST4[%dest.addr]
-	SWi %S29, -8, %S1<kill>; mem:ST4[%src.addr]
-	SWi %S29, -12, %S2<kill>; mem:ST4[%length.addr]
-	%S0<def> = LOADIMM 0
-	SWi %S29, -16, %S0<kill>; mem:ST4[%i]
+	SWi %S29, -4, %S0&lt;kill&gt;; mem:ST4[%dest.addr]
+	SWi %S29, -8, %S1&lt;kill&gt;; mem:ST4[%src.addr]
+	SWi %S29, -12, %S2&lt;kill&gt;; mem:ST4[%length.addr]
+	%S0&lt;def&gt; = LOADIMM 0
+	SWi %S29, -16, %S0&lt;kill&gt;; mem:ST4[%i]
 	%S0<def> = LWi %S29, -12; mem:LD4[%length.addr]
 	%S1<def> = LWi %S29, -16; mem:LD4[%i]
-	%S0<def> = SGEIrr %S1<kill>, %S0<kill>
-	IFTRUE %S0<kill>, <BB#4>
-	GOTO <BB#-1>  <--- NOTE basic block is now bad
+	%S0<def> = SGEIrr %S1&lt;kill&gt;, %S0<kill>
+	IFTRUE %S0&lt;kill&gt;, &lt;BB#4&gt;
+	GOTO &lt;BB#-1&gt;  &lt;--- NOTE basic block is now bad
 </pre>
 
 ### Sort
