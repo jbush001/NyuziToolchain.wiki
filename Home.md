@@ -37,3 +37,5 @@ copy:
 ### Implement both unsigned and signed comparisons.
 
 ### Figure out how to implement unordered vs. ordered comparisions.
+
+### Implement VectorProcInstrInfo::AnalyzeBranch
