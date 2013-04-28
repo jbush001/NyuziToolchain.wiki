@@ -6,6 +6,8 @@ To do:
 
 ### Implement global variables
 
+http://jonathan2251.github.io/lbd/globalvar.html
+
 ### Implement both unsigned and signed comparisons.
 
 ### Figure out how to implement unordered vs. ordered comparisions.
