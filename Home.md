@@ -1,9 +1,8 @@
 To do:
 
-### Evaluate how constants/pointers to global data are handled:
- * Assembler literal pool (use =label operator, similar to ARM)
- * LLVM emitted literal pool (is this possible?)
- * Global offset register/table
+### Transition globals/constants to use literal pool
+* need .emitliteralpool after function epilogue)
+* Add a new pattern to assign:  s<i>n</i> = &label or s<i>n</i> = <constant>
 
 ### Does not save link(r30) across a function call.
 
