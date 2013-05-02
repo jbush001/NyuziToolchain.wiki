@@ -1,8 +1,8 @@
 To do:
 
-### Transition globals/constants to use literal pool
-* need .emitliteralpool after function epilogue)
-* Add a new pattern to assign:  s<i>n</i> = &label or s<i>n</i> = <constant>
+### Transition constants to use literal pool
+  Need to add custom lowering to Constant<> node, make it load from literal pool.
+  Eliminate LOADIMM pattern
 
 ### Does not save link(r30) across a function call.
 
