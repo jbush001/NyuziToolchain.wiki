@@ -1,8 +1,6 @@
 To do:
 
-### Transition constants to use literal pool
-  Need to add custom lowering to Constant<> node, make it load from literal pool.
-  Eliminate LOADIMM pattern
+### Need a way of loading floating point literals (perhaps need to extend assembler with a new pseudo op type reg = literalpool(xxx))
 
 ### Does not save link(r30) across a function call.
 
