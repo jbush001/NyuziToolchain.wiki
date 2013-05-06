@@ -1,26 +1,19 @@
 To do:
 
-### Create a pattern to do a predicated vector write
-
-http://blog.llvm.org/2011/12/llvm-31-vector-changes.html
-
+* Enabling immediate arithmetic forms gives an error:
 <pre>
-%newval = add v16i32 %x, %y
-%z = select i16 %mask, v16i32 %x, v16i32 %newval
-
-...
-
-vi0{si0} = vi0 + vi1
+SLLSI: 	(set i32:i32:$dst, (shl:i32 i32:i32:$b, (imm:{i32:v16i32})&lt;&lt;P:Predicate_simm13&gt;&gt;:$c))
+Included from /Users/jeffbush/src/llvm-vectorproc/llvm/lib/Target/VectorProc/VectorProc.td:30:
+/Users/jeffbush/src/llvm-vectorproc/llvm/lib/Target/VectorProc/VectorProcInstrInfo.td:70:1: error: In SLLSI: Could not infer all types in pattern!
+defm SLL    : VPTernaryIntArith<"&lt;&lt;", shl&gt;;
 </pre>
 
-### Need a way of loading floating point literals (perhaps need to extend assembler with a new pseudo op type reg = literalpool(xxx))
+* Create a pattern to do a predicated vector stores (match on select pattern):
 
-### Does not save link(r30) across a function call.
+http://blog.llvm.org/2011/12/llvm-31-vector-changes.html
+http://lists.cs.uiuc.edu/pipermail/llvmdev/2013-May/061797.html
 
-### Implement function call/params/params for this arch.
-
-### Implement both unsigned and signed comparisons.
-
-### Figure out how to implement unordered vs. ordered comparisions.
-
-### Implement VectorProcInstrInfo::AnalyzeBranch
+* Does not save link(r30) across a function call.
+* Implement function call/params/params for this arch.
+* Figure out how to implement unordered vs. ordered comparisions.
+* Implement VectorProcInstrInfo::AnalyzeBranch (for optimizations)
