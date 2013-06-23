@@ -1,5 +1,6 @@
 The following code will add two vectors:
 
+<pre>
 typedef int __vi16 __attribute__((__vector_size__(16 * sizeof(int))));
 
 int main()
@@ -9,5 +10,5 @@ int main()
 
 	v0 = v0 + v1;
 }
-
+</pre>
 
