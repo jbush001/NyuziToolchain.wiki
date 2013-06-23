@@ -1,6 +1,6 @@
 To do:
 
-* The usual technique for converting to SSA in LLVM is to make all variable references be memory accesses, then run a Mem2Reg pass to convert these values back to registers. The current recommendation from LLVM maintainers is to use intrinsics for predicated load/store, but these are not recognized by Mem2Reg.  Currently, there doesn't appear to be a way to handle predicated code generation.
+* Add intrinsics for vector operations to clang
 * Integrate tests into llvm/test/CodeGen/VectorProc
 * Does not save link(r30) across a function call.
 * Compiler seems to use zextload/sext_inreg instead of sextload (pjwhash.c)
@@ -10,3 +10,6 @@ To do:
 * Reciprocal
 * Floating point division (use lowering to break down into estimate/refinement?)
 * Implement VectorProcInstrInfo::AnalyzeBranch (for optimizations)
+
+
+* The usual technique for converting to SSA in LLVM is to make all variable references be memory accesses, then run a Mem2Reg pass to convert these values back to registers. The current recommendation from LLVM maintainers is to use intrinsics for predicated load/store, but these are not recognized by Mem2Reg.  Currently, there doesn't appear to be a way to handle predicated code generation.
