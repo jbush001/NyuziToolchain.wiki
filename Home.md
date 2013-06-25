@@ -4,7 +4,7 @@ To do:
   - Vector stores/load (predicated, scatter/gather, strided, block)
   - Vector compare and pack into bit
   - Broadcast
-* Allow BUILD_VECTOR to use constant pool for constants.
+* Allow BUILD_VECTOR to use constant pool (see MachineConstantPool)
 * INSERT_VECTOR_ELT (lower to a shift and masked transfer of scalar)
 * SCALAR_TO_VECTOR is implemented incorrectly (should load only lowest lane and leave rest alone.  Currently loads all lanes)
 * Add intrinsics for __builtin_ctz and __builtin_clz
