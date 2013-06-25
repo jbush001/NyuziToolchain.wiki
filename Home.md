@@ -1,6 +1,7 @@
 To do:
 
 * Add intrinsics for vector operations to clang
+* Add intrinsics for __builtin_ctz and __builtin_clz
 * add support for shuffle_vector op.
 * Integrate tests into llvm/test/CodeGen/VectorProc
 * Does not save link(r30) across a function call.
