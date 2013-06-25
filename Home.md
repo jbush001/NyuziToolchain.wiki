@@ -1,8 +1,13 @@
 To do:
 
 * Add intrinsics for vector operations to clang
+  - Vector stores/load (predicated, scatter/gather, strided, block)
+  - Vector compare and pack into bit
+  - Broadcast
+* Allow BUILD_VECTOR to use constant pool for constants.
+* INSERT_VECTOR_ELT (lower to a shift and masked transfer of scalar)
+* SCALAR_TO_VECTOR is implemented incorrectly (should load only lowest lane and leave rest alone.  Currently loads all lanes)
 * Add intrinsics for __builtin_ctz and __builtin_clz
-* add support for shuffle_vector op.
 * Integrate tests into llvm/test/CodeGen/VectorProc
 * Does not save link(r30) across a function call.
 * Implement function call/params/params for this arch.
