@@ -1,5 +1,6 @@
-
 llc --debug <file.ll>
+
+* A vector with all the same element is a splat vector
 
 ### Mapping LLVM instruction to a pattern
 
