@@ -2,7 +2,6 @@
 <body>
 <table border="1px">
  <tr><th>Instruction<th>Status<th>Description
- <tr><td>ret<td><td>Does not support vector or floating point types
  <tr><td>br<td>Done<td>
  <tr><td>add<td>Done<td>
  <tr><td>fadd<td>Done<td>
@@ -19,13 +18,14 @@
  <tr><td>alloca<td>Done<td>
  <tr><td>load<td>Done<td>
  <tr><td>store<td>Done<td>
- <tr><td>zext ... to<td><td>Works for scalar, not for vector
- <tr><td>sext ... to<td><td>Works for scalar, not for vector
+ <tr><td>ret<td><td>Does not support vector or floating point types
  <tr><td>sitofp ... to<td>Done<td>
  <tr><td>bitcast ... to<td>Done<td>
  <tr><td>icmp<td>Done<td>
  <tr><td>fcmp<td>Done<td>
  <tr><td>fptosi ... to<td>Done<td>
+ <tr><td>zext ... to<td><td>Works for scalar, not for vector
+ <tr><td>sext ... to<td><td>Works for scalar, not for vector
  <tr><td>switch<td><td>
  <tr><td>indirectbr<td><td>
  <tr><td>invoke<td><td>No exception support
