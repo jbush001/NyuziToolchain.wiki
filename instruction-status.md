@@ -18,12 +18,12 @@
  <tr><td>alloca<td>Done<td>
  <tr><td>load<td>Done<td>
  <tr><td>store<td>Done<td>
- <tr><td>ret<td><td>Does not support vector or floating point types
  <tr><td>sitofp ... to<td>Done<td>
  <tr><td>bitcast ... to<td>Done<td>
  <tr><td>icmp<td>Done<td>
  <tr><td>fcmp<td>Done<td>
  <tr><td>fptosi ... to<td>Done<td>
+ <tr><td>ret<td><td>Does not support vector or floating point types
  <tr><td>zext ... to<td><td>Works for scalar, not for vector
  <tr><td>sext ... to<td><td>Works for scalar, not for vector
  <tr><td>switch<td><td>
