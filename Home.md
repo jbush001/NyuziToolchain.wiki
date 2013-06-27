@@ -10,7 +10,7 @@ To do:
 * Add intrinsics for __builtin_ctz and __builtin_clz
 * Integrate tests into llvm/test/CodeGen/VectorProc
 * Does not save link(r30) across a function call.
-* Implement function call/params/params for this arch.
+* Support vector arguments (>5) on stack.
 * Figure out how to implement unordered vs. ordered fp comparisions.
 * Floating point division (use lowering to break down into reciprocal estimate/refinement, or create a library function?)
 * Implement VectorProcInstrInfo::AnalyzeBranch (for optimizations)
