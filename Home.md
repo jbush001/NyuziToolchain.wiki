@@ -1,4 +1,5 @@
 To do:
+* Add a clang builtin to create splat vectors
 * Implement ways of initializing vectors
   - BUILD_VECTOR (constants, splat)
   - INSERT_VECTOR_ELT
