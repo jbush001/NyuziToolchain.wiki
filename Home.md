@@ -1,8 +1,7 @@
 To do:
 * Add a clang builtin to create splat vectors
 * Implement ways of initializing vectors
-  - BUILD_VECTOR (constants, splat)
-  - INSERT_VECTOR_ELT
+  - BUILD_VECTOR (constants)
   - SCALAR_TO_VECTOR
 * Always pushes r30 on the stack, even if it is not clobbered.
 * Figure out how to implement unordered vs. ordered fp comparisions.

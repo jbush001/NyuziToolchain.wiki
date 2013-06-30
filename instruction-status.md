@@ -23,7 +23,11 @@
  <tr><td>icmp<td>Done<td>
  <tr><td>fcmp<td>Done<td>
  <tr><td>fptosi ... to<td>Done<td>
- <tr><td>ret<td><td>Does not support vector or floating point types
+ <tr><td>select<td>Done<td>
+ <tr><td>insertelement<td>Done<td>
+ <tr><td>call<td>Done<td>
+ <tr><td>ret<td>Done<td>
+ <tr><td>phi<td>n/a<td>
  <tr><td>zext ... to<td><td>Works for scalar, not for vector
  <tr><td>sext ... to<td><td>Works for scalar, not for vector
  <tr><td>switch<td><td>
@@ -37,7 +41,6 @@
  <tr><td>srem<td><td>Not yet supported in hardware.
  <tr><td>frem<td><td>Not yet supported in hardware.
  <tr><td>lshr<td><td>Need to use unsigned register prefix
- <tr><td>insertelement<td><td>Will need custom lowering code/masked transfer
  <tr><td>shufflevector<td><td>
  <tr><td>extractvector<td><td>
  <tr><td>insertvale<td><td>
@@ -52,9 +55,6 @@
  <tr><td>uitofp ... to<td><td>Not supported in hardware
  <tr><td>ptrtoint ... to<td><td>
  <tr><td>inttoptr ... to<td><td>
- <tr><td>phi<td>n/a<td>
- <tr><td>select<td><td>
- <tr><td>call<td><td>Partial.  Does not save R30.  Some parameter types do not work.
  <tr><td>va_arg<td><td>
  <tr><td>landingpad<td><td>
 </table>
