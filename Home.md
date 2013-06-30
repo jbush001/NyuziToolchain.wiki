@@ -7,4 +7,5 @@ To do:
 * Always pushes r30 on the stack, even if it is not clobbered.
 * Figure out how to implement unordered vs. ordered fp comparisions.
 * Floating point division (use lowering to break down into reciprocal estimate/refinement, or create a library function?)
+* Switch away from using SP namespace (which is used by Sparc)
 * Implement VectorProcInstrInfo::AnalyzeBranch (for optimizations)
