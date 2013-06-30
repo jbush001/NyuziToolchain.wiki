@@ -1,4 +1,5 @@
 To do:
+* Support ConstantPool nodes with vectors
 * Add a clang builtin to create splat vectors
 * Implement ways of initializing vectors
   - BUILD_VECTOR (constants)
