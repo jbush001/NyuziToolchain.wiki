@@ -1,5 +1,6 @@
 To do:
 * Support ConstantPool nodes with vectors
+* Investigating creating vector of pointers type, represent in builtins/intrinsics
 * Add a clang builtin to create splat vectors
 * Implement ways of initializing vectors
   - BUILD_VECTOR (constants)
