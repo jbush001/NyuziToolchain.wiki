@@ -1,7 +1,7 @@
 To do:
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
 * Implement vector floating point conversion ops
-* Investigating creating vector of pointers type, represent in builtins/intrinsics
+* Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
 * Add a clang builtin to create splat vectors
 * Implement ways of initializing vectors
   - BUILD_VECTOR (constants)
