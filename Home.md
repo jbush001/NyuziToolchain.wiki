@@ -1,4 +1,5 @@
 To do:
+* Use Builder.CreateVectorSplat in tools/clang/lib/CodeGen/CGBuiltin.cpp for _builtin_vp_makevector...
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
 * Implement vector floating point conversion ops
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
