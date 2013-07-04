@@ -1,11 +1,11 @@
 To do:
+* Frame pointer not restored at end of function
 * Not reserving a large enough stack frame.
 <pre>
 	s29 = s29 - 1024
 ...
 	mem_l[s29 + 2048] = v16
 </pre>
-* Use frame pointer register.
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
 * Implement vector floating point conversion ops
