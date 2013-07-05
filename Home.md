@@ -1,4 +1,6 @@
 To do:
+* Asserts on tail call with return value:
+Assertion failed: ((!CLI.IsTailCall || InVals.empty()) && "LowerCall emitted a return value for a tail call!"), function LowerCallTo, file /Users/jeffbush/src/llvm-vectorproc/llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp, line 6493
 * Add reciprocal built-in
 * Lower fp division to reciprocal/multiply
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte
