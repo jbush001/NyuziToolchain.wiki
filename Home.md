@@ -11,6 +11,7 @@ To do:
 * Floating point division (use lowering to break down into reciprocal estimate/refinement, or create a library function?)
 * Switch away from using SP namespace (which is used by Sparc)
 * Implement VectorProcInstrInfo::AnalyzeBranch (for optimizations)
+* Handle adde/sube
 
 Failing test cases:
 * CodeGen/Generic/2006-04-28-Sign-extend-bool.ll: Cannot select: 0x7fe72282cc10: i32 = sign_extend_inreg
@@ -27,7 +28,4 @@ Failing test cases:
 * CodeGen/Generic/fneg-fabs.ll: Cannot select: 0x7fbdd202e810: f32 = fneg
 * CodeGen/Generic/fp_to_int.ll: Cannot select: 0x7fae1982e310: i32 = fp_to_uint
 * CodeGen/Generic/stacksave-restore.ll: Cannot select: 0x7f9fab02ce10: i32,ch = dynamic_stackalloc
-* CodeGen/Generic/undef-phi.ll: *** Bad machine code: Explicit definition marked as use ***
-- function:    push
-- basic block: BB#0 entry (0x7fcea882e9a0)
-- instruction: MOVEREG %FP_REG, %SP_REG
+* CodeGen/Generic/undef-phi.ll: *** Bad machine code: Explicit definition marked as use *** (MOVEREG)
