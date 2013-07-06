@@ -1,7 +1,5 @@
 To do:
-* Asserts on tail call with return value:
-Assertion failed: ((!CLI.IsTailCall || InVals.empty()) && "LowerCall emitted a return value for a tail call!"), function LowerCallTo, file /Users/jeffbush/src/llvm-vectorproc/llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp, line 6493
-* Why does it say '; 2-byte Folded Spill' instead of 4-byte
+* Why does it say '; 2-byte Folded Spill' instead of 4-byte?
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
 * Implement vector floating point conversion ops
