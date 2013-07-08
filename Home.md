@@ -1,7 +1,8 @@
 To do:
 * Implement built-in assembler support
  - See MipsCodeEmitter::getMemEncoding for how to encode memory operands
- - Constants are currently handled by old assembler literal pool.  Need to reimplement this functionality in LLVM.  Look at ARM constant island handling.
+ - Constants are currently handled by old assembler literal pool.  
+ - Globals, relocations.
  - Branches.  Look at jmptarget pattern in MipsInstrInfo.td
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte?
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
