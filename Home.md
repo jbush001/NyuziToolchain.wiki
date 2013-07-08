@@ -1,5 +1,5 @@
 To do:
-* Implement built-in assembler support
+* Implement built-in assembler support (http://www.embecosm.com/appnotes/ean10/ean10-howto-llvmas-1.0.html)
  - See MipsCodeEmitter::getMemEncoding for how to encode memory operands
  - Constants are currently handled by old assembler literal pool.  
  - Globals, relocations.
