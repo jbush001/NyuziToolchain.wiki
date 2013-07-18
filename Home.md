@@ -1,13 +1,4 @@
 To do:
-* Creating an inline function that uses a constant or global will assert because the function is emitted in its own section (thus the symbol cannot be resolved immediately and it tries to create a relocation).
-<pre>
-	.text
-	.align	4
-LCPI3_0:
-	.word	4294901764
-	.section	.text._ZN12DebugPrinter9writeCharEc,"axG",@progbits,_ZN12DebugPrinter9writeCharEc,comdat
-</pre>
-
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte?
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
