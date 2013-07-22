@@ -1,4 +1,12 @@
 To do:
+* Bug: when casting between floating and integer vectors, it does a bitconvert instead of an actual conversion:
+<pre>
+vecf16 f;
+...
+veci16 i = (veci16) f;
+
+  %86 = bitcast <16 x float> %add7.us to <16 x i32>
+</pre>
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte?
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
