@@ -1,4 +1,5 @@
 To do:
+* Make floating point constants not default to double type (perhaps disable double support entirely).
 * Bug: when casting between floating and integer vectors, it does a bitconvert instead of an actual conversion:
 <pre>
 vecf16 f;
