@@ -1,5 +1,5 @@
 To do:
-* Create mux intrinsics to allow predication with arithmetic instructions.
+* Fix mux intrinsics to allow predication with arithmetic instructions (BI__builtin_vp_vector_muxi).  Need to create a VSelect node from the builder (need to convert the mask into a vector v16i1).
 * Make floating point constants not default to double type (perhaps disable double support entirely).
 * Bug: when casting between floating and integer vectors, cfe does a bitconvert instead of an actual conversion:
 <pre>
@@ -9,7 +9,7 @@ veci16 i = (veci16) f;
 
   %86 = bitcast <16 x float> %add7.us to <16 x i32>
 </pre>
-* Get rid of vector comparison intrinsics vp_mask_cmpi_ugt. The Clang builtin functions should use native instructions and bitconvert them to native types.
+* Get rid of vector comparison intrinsics vp_mask_cmpi_ugt. The Clang builtin functions should use native instructions and bitconvert them to appropriate types.
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte?
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
