@@ -1,4 +1,5 @@
 To do:
+* Get rid of __builtin_vp_makevectorX() (What is CK_VectorSplat?  Can this be used?  Otherwise modify compiler).
 * Fix mux intrinsics to allow predication with arithmetic instructions (BI__builtin_vp_vector_muxi).  Need to create a VSelect node from the builder (need to convert the mask into a vector v16i1).
 * Make floating point constants not default to double type (perhaps disable double support entirely).
 * Bug: when casting between floating and integer vectors, cfe does a bitconvert instead of an actual conversion:
