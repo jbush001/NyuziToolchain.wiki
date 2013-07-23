@@ -15,7 +15,7 @@ http://lists.cs.uiuc.edu/pipermail/cfe-dev/2012-April/020902.html
 http://lists.cs.uiuc.edu/pipermail/cfe-dev/2012-April/020890.html
 * Get rid of vector comparison intrinsics vp_mask_cmpi_ugt. The Clang builtin functions should use native instructions and bitconvert them to appropriate types.
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte?
-* Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
+* Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*> (http://blog.llvm.org/2011/12/llvm-31-vector-changes.html)
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
 * sdiv/smod/fmod
 * Use Builder.CreateVectorSplat in tools/clang/lib/CodeGen/CGBuiltin.cpp for _builtin_vp_makevector...
