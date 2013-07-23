@@ -10,6 +10,7 @@ veci16 i = (veci16) f;
 
   %86 = bitcast <16 x float> %add7.us to <16 x i32>
 </pre>
+Appears to be AltiVec messiness: http://gcc.gnu.org/ml/gcc/2006-10/msg00242.html
 * Get rid of vector comparison intrinsics vp_mask_cmpi_ugt. The Clang builtin functions should use native instructions and bitconvert them to appropriate types.
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte?
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*>
