@@ -25,6 +25,7 @@ Can fix by changing tools/clang/lib/Sema/SemaExpr.cpp.  Make CheckVectorCast be 
 * Figure out how to implement unordered vs. ordered fp comparisions.
 * Implement VectorProcInstrInfo::AnalyzeBranch (for optimizations)
 * Handle adde/sube
+* Perhaps create a new vector type specific to this architecture that has more sane behavior around conversions.
 
 Failing test cases:
 * CodeGen/Generic/2006-04-28-Sign-extend-bool.ll: Cannot select: 0x7fe72282cc10: i32 = sign_extend_inreg
