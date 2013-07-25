@@ -23,7 +23,6 @@ Can fix by changing tools/clang/lib/Sema/SemaExpr.cpp.  Make CheckVectorCast be 
 * Use Builder.CreateVectorSplat in tools/clang/lib/CodeGen/CGBuiltin.cpp for _builtin_vp_makevector...
 * SCALAR_TO_VECTOR
 * Figure out how to implement unordered vs. ordered fp comparisions.
-* Implement VectorProcInstrInfo::AnalyzeBranch (for optimizations)
 * Handle adde/sube
 * Perhaps create a new vector type specific to this architecture that has more sane behavior around conversions.
 
