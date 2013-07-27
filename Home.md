@@ -1,6 +1,6 @@
 To do:
+* Unresolved PC relative fixup in an assembled module will assert instead of reporting 'unknown symbol'.
 * Make global C function symbols start with _
-* Get rid of __builtin_vp_makevectorX() (What is CK_VectorSplat?  Can this be used?  Otherwise modify compiler).
 * Fix mux intrinsics to allow predication with arithmetic instructions (BI__builtin_vp_vector_muxi).  Need to create a VSelect node from the builder (need to convert the mask into a vector v16i1).
 * Make floating point constants not default to double type (perhaps disable double support entirely).
 * Bug: when casting between floating and integer vectors, cfe does a bitconvert instead of an actual conversion:
@@ -26,6 +26,7 @@ Can fix by changing tools/clang/lib/Sema/SemaExpr.cpp.  Make CheckVectorCast be 
 * Figure out how to implement unordered vs. ordered fp comparisions.
 * Handle adde/sube
 * Perhaps create a new vector type specific to this architecture that has more sane behavior around conversions.
+* Get rid of __builtin_vp_makevectorX() (What is CK_VectorSplat?  Can this be used?  Otherwise modify compiler).
 
 Failing test cases:
 * CodeGen/Generic/2006-04-28-Sign-extend-bool.ll: Cannot select: 0x7fe72282cc10: i32 = sign_extend_inreg
