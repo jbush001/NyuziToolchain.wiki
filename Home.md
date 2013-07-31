@@ -1,5 +1,4 @@
 To do:
-* Relax constraints on llvm builtins (IntrReadMem, IntrReadArgMem, IntrNoMem, etc) to allow more optimization.
 * Unresolved PC relative fixup in an assembled module will assert instead of reporting 'unknown symbol'.
 * Make global C function symbols start with _
 * Fix mux intrinsics to allow predication with arithmetic instructions (BI__builtin_vp_vector_muxi).  Need to create a VSelect node from the builder (need to convert the mask into a vector v16i1).
