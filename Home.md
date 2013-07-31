@@ -4,19 +4,6 @@ To do:
 * Make global C function symbols start with _
 * Fix mux intrinsics to allow predication with arithmetic instructions (BI__builtin_vp_vector_muxi).  Need to create a VSelect node from the builder (need to convert the mask into a vector v16i1).
 * Make floating point constants not default to double type (perhaps disable double support entirely).
-* Bug: when casting between floating and integer vectors, cfe does a bitconvert instead of an actual conversion:
-<pre>
-vecf16 f;
-...
-veci16 i = (veci16) f;
-
-  %86 = bitcast <16 x float> %add7.us to <16 x i32>
-</pre>
-Appears to be AltiVec messiness: http://gcc.gnu.org/ml/gcc/2006-10/msg00242.html
-http://lists.cs.uiuc.edu/pipermail/cfe-dev/2012-April/020902.html
-http://lists.cs.uiuc.edu/pipermail/cfe-dev/2012-April/020890.html
-Maybe able to use ext_vector to work around this.
-Can fix by changing tools/clang/lib/Sema/SemaExpr.cpp.  Make CheckVectorCast be the same as CheckExtVectorCast.
 * Get rid of vector comparison intrinsics vp_mask_cmpi_ugt. The Clang builtin functions should use native instructions and bitconvert them to appropriate types.
 * Why does it say '; 2-byte Folded Spill' instead of 4-byte?
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*> (http://blog.llvm.org/2011/12/llvm-31-vector-changes.html)
@@ -28,6 +15,7 @@ Can fix by changing tools/clang/lib/Sema/SemaExpr.cpp.  Make CheckVectorCast be 
 * Handle adde/sube
 * Perhaps create a new vector type specific to this architecture that has more sane behavior around conversions.
 * Get rid of __builtin_vp_makevectorX() (What is CK_VectorSplat?  Can this be used?  Otherwise modify compiler).
+* Make switch load jump address directly into PC instead of using intermediate register
 
 Failing test cases:
 * CodeGen/Generic/2006-04-28-Sign-extend-bool.ll: Cannot select: 0x7fe72282cc10: i32 = sign_extend_inreg
