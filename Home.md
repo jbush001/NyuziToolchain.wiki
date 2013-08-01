@@ -17,8 +17,6 @@ To do:
 * Make switch load jump address directly into PC instead of using intermediate register
 
 Failing test cases:
-* CodeGen/Generic/2006-04-28-Sign-extend-bool.ll: Cannot select: 0x7fe72282cc10: i32 = sign_extend_inreg
-* CodeGen/Generic/2006-06-28-SimplifySetCCCrash.l: Cannot select: 0x7f9f53038d10: ch = br_jt
 * CodeGen/Generic/2007-01-15-LoadSelectCycle.ll: Cannot select: 0x7fcb1882f010: i32 = select
 * CodeGen/Generic/2007-04-27-InlineAsm-X-Dest.ll: Cannot select: 0x7fa15082cb10: i32 = any_extend 0x7fa15082c610 [ID=11] 0x7fa15082c610: v16i1,ch,glue = CopyFromReg
 * CodeGen/Generic/2008-02-04-Ctlz.ll: Cannot select: 0x7fa7c8831610: i32 = ctpo
@@ -31,4 +29,3 @@ Failing test cases:
 * CodeGen/Generic/fneg-fabs.ll: Cannot select: 0x7fbdd202e810: f32 = fneg
 * CodeGen/Generic/fp_to_int.ll: Cannot select: 0x7fae1982e310: i32 = fp_to_uint
 * CodeGen/Generic/stacksave-restore.ll: Cannot select: 0x7f9fab02ce10: i32,ch = dynamic_stackalloc
-* CodeGen/Generic/undef-phi.ll: *** Bad machine code: Explicit definition marked as use *** (MOVEREG)
