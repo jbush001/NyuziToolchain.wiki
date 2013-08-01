@@ -19,9 +19,7 @@ To do:
 Failing test cases:
 * CodeGen/Generic/2007-01-15-LoadSelectCycle.ll: Cannot select: 0x7fcb1882f010: i32 = select
 * CodeGen/Generic/2007-04-27-InlineAsm-X-Dest.ll: Cannot select: 0x7fa15082cb10: i32 = any_extend 0x7fa15082c610 [ID=11] 0x7fa15082c610: v16i1,ch,glue = CopyFromReg
-* CodeGen/Generic/2008-02-04-Ctlz.ll: Cannot select: 0x7fa7c8831610: i32 = ctpo
 * CodeGen/Generic/2011-01-06-BigNumberCrash.ll: Cannot select: 0x7fbaf303e410: i32 = select (i32, i32, i32)
-* CodeGen/Generic/2012-06-08-APIntCrash.ll: Cannot select: 0x7fb0aa830010: v16i32 = scalar_to_vector 
 * CodeGen/Generic/2002-04-16-StackFrameSizeAlignment.ll: Assertion failed: (StackSize < 4096), function emitPrologue (need to handle large stack frames properly)
 * CodeGen/Generic/APIntLoadStore.ll: Cannot select: 0x7ff399036410: i32,ch = load 0x10e45d6e8
 * CodeGen/Generic/2007-04-08-MultipleFrameIndices.ll: variable arguments not implemented yet
