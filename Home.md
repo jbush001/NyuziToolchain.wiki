@@ -1,6 +1,7 @@
 To do:
 * Unresolved PC relative fixup in an assembled module will assert.  Normally, it is up to the linker (not the assembler) to report unknown symbols.  These fixups do not get turned into relocations. 
 * Make global C function symbols start with _ so they don't clash with internal functions.
+* Implement atomic_cmp_swap
 * Fix mux intrinsics to allow predication with arithmetic instructions (BI__builtin_vp_vector_muxi).  Need to create a VSelect node from the builder (need to convert the mask into a vector v16i1).
 * Make floating point constants not default to double type (perhaps disable double support entirely).
 * Get rid of vector comparison intrinsics vp_mask_cmpi_ugt. The Clang builtin functions should use native instructions and bitconvert them to appropriate types.
