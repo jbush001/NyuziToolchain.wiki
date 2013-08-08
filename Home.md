@@ -1,4 +1,12 @@
 To do:
+* When list.cpp whole program test is run at -O0, stack objects overlap:
+<pre>
+	move s0, 117
+	store.8 s0, 35(fp)       ; Stack operand passed by value.  This clobbers the object on stack.
+	lea s1, 35(fp)
+	load.32 s0, 32(fp)       ; This is the location of the object on the stack
+	call _ZN4ListIcE7enqueueERKc
+</pre>
 * Unresolved PC relative fixup in an assembled module will assert.  Normally, it is up to the linker (not the assembler) to report unknown symbols.  These fixups do not get turned into relocations. 
 * Make global C function symbols start with _ so they don't clash with internal functions.
 * Implement atomic_cmp_swap
