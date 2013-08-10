@@ -1,5 +1,5 @@
 To do:
-* Jump table needs to be implemented much like constant pool: emit in same section as function (use MachineJumpTableInfo::EK_Inline and expand in VectorProcAsmPrinter).  Also, VectorProcMCInstLower::Lower needs to use GetJTISymbol instead of GetCPISymbol. 
+* Compute capacity of immediate field based on instruction (currently conservatively uses smallest size available)
 * When list.cpp whole program test is run at -O0, stack objects overlap:
 <pre>
 	move s0, 117
