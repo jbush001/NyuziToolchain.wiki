@@ -8,14 +8,11 @@ To do:
 * Get rid of vector comparison intrinsics vp_mask_cmpi_ugt. The Clang builtin functions should use native instructions and bitconvert them to appropriate types.
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*> (http://blog.llvm.org/2011/12/llvm-31-vector-changes.html)
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
-* sdiv/smod/fmod
 * Use Builder.CreateVectorSplat in tools/clang/lib/CodeGen/CGBuiltin.cpp for _builtin_vp_makevector...
-* SCALAR_TO_VECTOR
 * Figure out how to implement unordered vs. ordered fp comparisions.
+* sdiv/smod/fmod
 * Handle adde/sube
 * Perhaps create a new vector type specific to this architecture that has more sane behavior around conversions.
-* Get rid of __builtin_vp_makevectorX() (What is CK_VectorSplat?  Can this be used?  Otherwise modify compiler).
-* Make switch load jump address directly into PC instead of using intermediate register
 
 Failing test cases:
 * CodeGen/Generic/2007-01-15-LoadSelectCycle.ll: Cannot select: 0x7fcb1882f010: i32 = select
