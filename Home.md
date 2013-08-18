@@ -1,4 +1,5 @@
 To do:
+* Fix unary ops: support all instruction formats, add to standard test suite.
 * Compute capacity of immediate field based on instruction (currently conservatively uses smallest size available)
 * Unresolved PC relative fixup in an assembled module will assert.  Normally, it is up to the linker (not the assembler) to report unknown symbols.  These fixups do not get turned into relocations. 
 * Make global C function symbols start with _ so they don't clash with internal functions.
