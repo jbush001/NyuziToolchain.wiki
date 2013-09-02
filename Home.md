@@ -1,4 +1,5 @@
 To do:
+* The ScalarLoadInst multiclass does floating point operations, but allows widths less than 32.  That doesn't make sense.
 * Modify scripts in test/MC/VectorProc/ to generate both assembler and disassembler tests.
 * Fix disassembler
 * Fix unary ops: support all instruction formats, add to standard test suite.
