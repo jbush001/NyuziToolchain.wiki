@@ -3,7 +3,7 @@ To do:
 * Modify scripts in test/MC/VectorProc/ to generate both assembler and disassembler tests.
 * Fix disassembler:
  - Register mapping is not correct
- - Remove duplicate instruction forms: STORE_MASK, LOAD_CPOOLI, INT_SCATTER_STOREF_MASKED, INT_GATHER_LOADF_MASKED, INT_SCATTER_STOREF, INT_GATHER_LOADF
+ - Remove duplicate instruction forms: STORE_MASK, LOAD_CPOOLI
 * Fix unary ops: support all instruction formats, add to standard test suite.
 * Compute capacity of immediate field based on instruction (currently conservatively uses smallest size available)
 * Unresolved PC relative fixup in an assembled module will assert.  Normally, it is up to the linker (not the assembler) to report unknown symbols.  These fixups do not get turned into relocations. 
