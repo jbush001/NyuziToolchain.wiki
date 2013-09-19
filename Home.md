@@ -1,4 +1,5 @@
 To do:
+* _GLOBAL__I_a doesn't not seem to obey rules for saving registers.  Research and potentially fix start.s to handle this properly.
 * -fuse-init-array doesn't work correctly: clang complains the argument is unused, but then does not set it.  Should default to true for this architecture (currently hacked to force to true in backend, see lib/Target/VectorProc/VectorProcTargetObjectFile.cpp).
 * Add load effective address form for arbitrary labels, accessible from assembly (currently jump table and frame address only).
 * Fix unary ops: support all instruction formats, add to standard test suite.
