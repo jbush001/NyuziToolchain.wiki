@@ -1,5 +1,5 @@
 To do:
-* -fuse-init-array doesn't work correctly: clang complains the argument is unused, but then does not set it.  Should default to true for this architecture (currently hacked to force to true in backend, see 32  lib/Target/VectorProc/VectorProcTargetObjectFile.cpp).
+* -fuse-init-array doesn't work correctly: clang complains the argument is unused, but then does not set it.  Should default to true for this architecture (currently hacked to force to true in backend, see lib/Target/VectorProc/VectorProcTargetObjectFile.cpp).
 * Add load effective address form for arbitrary labels, accessible from assembly (currently jump table and frame address only).
 * Fix unary ops: support all instruction formats, add to standard test suite.
 * Compute capacity of immediate field based on instruction (currently conservatively uses smallest size available)
