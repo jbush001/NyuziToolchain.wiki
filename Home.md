@@ -1,4 +1,5 @@
 To do:
+* LLD puts first segment at a non-zero address
 * _GLOBAL__I_a doesn't not seem to obey rules for saving registers.  
 * -fuse-init-array doesn't work correctly: clang does not recognize it. Should default to true for this architecture (currently hacked to force to true in backend, lib/Target/VectorProc/VectorProcTargetObjectFile.cpp).
 * Add load effective address form for arbitrary labels, accessible from assembly (currently jump table and frame address only).
