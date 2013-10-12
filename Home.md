@@ -1,4 +1,5 @@
 To do:
+* (should the build flag be CMAKE_BUILD_TYPE=Release)
 * LLD puts first segment at a non-zero address
 * Experiment with differing numbers of callee/caller saved registers.  Look at performance.
 * -fuse-init-array doesn't work correctly: clang does not recognize it. Should default to true for this architecture (currently hacked to force to true in backend, lib/Target/VectorProc/VectorProcTargetObjectFile.cpp).
