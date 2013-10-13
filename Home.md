@@ -1,6 +1,7 @@
 To do:
-* LLD puts first segment at a non-zero address
+* BUG: LLD puts first segment at a non-zero address
 * 'install' target copies a ton of junk that is not needed
+* Explore using bitcode as object files and enabling link time optimizations (http://llvm.org/docs/LinkTimeOptimization.html)
 * Add load effective address form for arbitrary labels, accessible from assembly (currently jump table and frame address only).
 * Fix special unary ops (ftoi, itof, reciprocal, sext.8, sext.16): support all instruction formats, add to standard test suite.
 * Compute capacity of immediate field based on instruction--currently conservatively uses smallest size available.  Need to implement getImmediateFieldSize in VectorProcISelLowering.cpp (see VectorProcTargetLowering::LowerConstant)
