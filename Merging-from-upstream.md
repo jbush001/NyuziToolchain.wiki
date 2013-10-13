@@ -35,5 +35,5 @@ git commit -a -m "Merge from upstream, SVN change #xxxxxx"
 <pre>
 git checkout master
 git merge vendor
+git diff --name-only --diff-filter=U  # Show list of conflicts
 </pre>
-
