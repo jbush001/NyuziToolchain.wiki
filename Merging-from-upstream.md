@@ -1,0 +1,39 @@
+- Clone a new work directory
+<pre>
+git clone git@github.com:jbush001/LLVM-GPGPU.git llvm_merge
+cd llvm_merge
+</pre>
+
+- Switch to vendor branch
+<pre>
+git checkout vendor
+</pre>
+
+- Obliterate existing code and sync SVN repositories over the top of it. Remember the revision number
+<pre>
+rm -rf *
+rm .clang_format
+rm .arcconfig
+svn co http://llvm.org/svn/llvm-project/llvm/trunk .
+svn co http://llvm.org/svn/llvm-project/cfe/trunk tools/clang
+svn co http://llvm.org/svn/llvm-project/lld/trunk tools/lld
+</pre>
+
+- Remove SVN and GIT boogers
+<pre>
+find . -name .svn | xargs rm -rf
+find . -name .gitignore | xargs rm
+</pre>
+
+- Check it in 
+<pre>
+git add .
+git commit -a -m "Merge from upstream, SVN change #xxxxxx"
+</pre>
+
+- Switch back to master and merge
+<pre>
+git checkout master
+git merge vendor
+</pre>
+
