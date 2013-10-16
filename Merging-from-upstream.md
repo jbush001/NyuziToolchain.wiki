@@ -12,7 +12,7 @@ git checkout vendor
 - Obliterate existing code and sync SVN repositories over the top of it. Remember the revision number
 <pre>
 rm -rf *
-rm .clang_format
+rm .clang-format
 rm .arcconfig
 svn co http://llvm.org/svn/llvm-project/llvm/trunk .
 svn co http://llvm.org/svn/llvm-project/cfe/trunk tools/clang
