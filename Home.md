@@ -1,5 +1,5 @@
 To do:
-* BUG: test/CodeGen/VectorProc/uconv-bug.ll fails.
+* BUG: test/CodeGen/VectorProc/uconv-bug.ll fails.  Looks like a DAGToDAG issue (having a PC relative load with a register offset is not legal).
 * BUG: LLD puts first segment at a non-zero address
 * 'install' target copies a ton of junk that is not needed
 * Explore using bitcode as object files and enabling link time optimizations (http://llvm.org/docs/LinkTimeOptimization.html)
