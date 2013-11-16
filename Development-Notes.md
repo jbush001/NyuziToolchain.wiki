@@ -11,7 +11,7 @@ llc --debug <file.ll>
 ### Adding a new instrinsic
 
 1. Add a new item to include/llvm/IR/IntrinsicsVectorProc.td
-2. Match the intrinsic directly with a pattern (int_<intrinsic name>)
+2. Match the intrinsic directly with a pattern (int_<i>intrinsic name</i>)
 3. In tools/clang/lib/CodeGen/CGBuiltin.cpp, make a call to a function with the name of your intrinsic. LLVM will automatically massage this.
 4. Add the builtin to tools/clang/include/clang/Basic/BuiltinsVectorProc.def
 
