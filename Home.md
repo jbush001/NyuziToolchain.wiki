@@ -1,4 +1,5 @@
 To do:
+* The shuffle intrinsic numbers vector elements backwards from what is expected.  Should probably fix in hardware.
 * Support inverse mask pattern for load stores
 * Make insert_vector_elt lowering use inverted mask (this allows splat as the second parameter, which means it can be scalar)
 * Support 'not' instruction
