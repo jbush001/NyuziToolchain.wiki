@@ -1,5 +1,4 @@
 To do:
-* May need to add a new type legalization form to convert v16i1 types to i32.  This will allow blend functions to work. Will also get rid of vector comparison intrinsics vp_mask_cmpi_ugt and use native instructions.
 * BUG: LLD puts first segment at a non-zero address
 * 'install' target copies a ton of junk that is not needed
 * Explore using bitcode as object files and enabling link time optimizations (http://llvm.org/docs/LinkTimeOptimization.html)
