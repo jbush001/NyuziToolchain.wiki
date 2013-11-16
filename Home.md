@@ -1,6 +1,7 @@
 To do:
 * Support inverse mask pattern for load stores
-* Support not instruction
+* Make insert_vector_elt lowering use inverted mask (this allows splat as the second parameter, which means it can be scalar)
+* Support 'not' instruction
 * BUG: LLD puts first segment at a non-zero address
 * 'install' target copies a ton of junk that is not needed
 * Explore using bitcode as object files and enabling link time optimizations (http://llvm.org/docs/LinkTimeOptimization.html)
