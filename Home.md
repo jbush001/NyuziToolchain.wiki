@@ -12,7 +12,6 @@ To do:
 * Make floating point constants not default to double type in Clang (perhaps disable double support entirely).
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*> (http://blog.llvm.org/2011/12/llvm-31-vector-changes.html)
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
-* Use Builder.CreateVectorSplat in tools/clang/lib/CodeGen/CGBuiltin.cpp for _builtin_vp_makevector...
 * Unordered comparisions not supported
 * fmod
 * Handle adde/sube
