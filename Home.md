@@ -1,4 +1,5 @@
 To do:
+* Add VectorProcTargetTransformInfo to enable loop vectorization.
 * Support inverse mask pattern for load stores
 * Support 'not' instruction
 * BUG: LLD puts first segment at a non-zero address
