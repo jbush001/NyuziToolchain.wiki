@@ -1,4 +1,5 @@
 To do:
+* A setne instruction that has an immediate 0 can be eliminated.
 * Add VectorProcTargetTransformInfo to enable loop vectorization.
 * Support inverse mask pattern for load stores
 * Support 'not' instruction
