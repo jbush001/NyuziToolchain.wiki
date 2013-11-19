@@ -1,5 +1,6 @@
 To do:
-* A setne instruction that has an immediate 0 can be eliminated.
+* Add __any, __all intrinsics
+* A setne instruction that has an immediate 0 can be eliminated (optimization)
 * Add VectorProcTargetTransformInfo to enable loop vectorization.
 * Support inverse mask pattern for load stores
 * Support 'not' instruction
