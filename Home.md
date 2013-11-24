@@ -1,4 +1,5 @@
 To do:
+* Make asm parser use class for memory operands
 * Add __any, __all intrinsics
 * A setne instruction that has an immediate 0 can be eliminated (optimization)
 * Add VectorProcTargetTransformInfo to enable loop vectorization.
