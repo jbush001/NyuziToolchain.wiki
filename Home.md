@@ -1,7 +1,6 @@
 To do:
 * Move runtime functions like __udivsi3 into a library built in the compiler tree and automatically pulled into linker (basically a lite version of compiler-rt)
-* Make asm parser use class for memory operands
-* Add __any, __all intrinsics
+* Add __all intrinsics
 * A setne instruction that has an immediate 0 can be eliminated (optimization)
 * Add VectorProcTargetTransformInfo to enable loop vectorization.
 * Support inverse mask pattern for load stores
