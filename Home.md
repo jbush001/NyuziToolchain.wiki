@@ -1,14 +1,14 @@
 To do:
+* Add support for assembling load effective address for arbitrary labels.
 * Move runtime functions like __udivsi3 into a library built in the compiler tree and automatically pulled into linker (basically a lite version of compiler-rt)
+* Should register names start with % or $ to avoid ambiguity with load from label instructions?
 * Add __all intrinsics
 * A setne instruction that has an immediate 0 can be eliminated (optimization)
-* Add VectorProcTargetTransformInfo to enable loop vectorization.
+* Add VectorProcTargetTransformInfo to enable loop vectorization (more work is needed)
 * Support inverse mask pattern for load stores
 * Support 'not' instruction
 * BUG: LLD puts first segment at a non-zero address
-* 'install' target copies a ton of junk that is not needed
 * Explore using bitcode as object files and enabling link time optimizations (http://llvm.org/docs/LinkTimeOptimization.html)
-* Add load effective address form for arbitrary labels, accessible from assembly (currently jump table and frame address only).
 * Fix special unary ops (ftoi, itof, reciprocal, sext.8, sext.16): support all instruction formats, add to standard test suite.
 * Compute capacity of immediate field based on instruction--currently conservatively uses smallest size available.
 * Unresolved PC relative fixup in an assembled module will assert.  Normally, it is up to the linker (not the assembler) to report unknown symbols.  These fixups do not get turned into relocations. 
