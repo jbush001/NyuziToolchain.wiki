@@ -1,4 +1,5 @@
 To do:
+* VectorProcDAGToDAGISel::SelectADDRri checks for add of int<13>.  This does not correspond to the size of the offset field in a memory instruction.  Need to adjust and possibly check for masked and unmasked versions (which have differently sized fields)
 * Add support for assembling load effective address for arbitrary labels.
 * Move runtime functions like __udivsi3 into a library built in the compiler tree and automatically pulled into linker (basically a lite version of compiler-rt)
 * Should register names start with % or $ to avoid ambiguity with load from label instructions?
