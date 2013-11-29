@@ -1,4 +1,5 @@
 To do:
+* Change getfield mnemonic to something clearer
 * Doing a block load with a vector pointer register is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
 * .org 512 sets ip to invalid address in some cases (eg. blockLoad test).  Probably LLD bug.
 * VectorProcDAGToDAGISel::SelectADDRri checks for add of int<13>.  This does not correspond to the size of the offset field in a memory instruction.  Need to adjust and possibly check for masked and unmasked versions (which have differently sized fields)
