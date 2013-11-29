@@ -1,4 +1,5 @@
 To do:
+* Support assembly of cache control instructions with offset
 * Figure out why immediate getfield causes rendering problems with 3D engine.
 * Change getfield mnemonic to something clearer
 * Doing a block load with a vector pointer register is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
