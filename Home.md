@@ -1,4 +1,5 @@
 To do:
+* llc -debug has been disabled (Needs to be debug or assert build)
 * Support assembly of cache control instructions with offset
 * Figure out why immediate getfield causes rendering problems with 3D engine.
 * Change getfield mnemonic to something clearer
