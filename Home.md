@@ -1,4 +1,5 @@
 To do:
+* Set -ffreestanding ?
 * llc -debug has been disabled (Needs to be debug or assert build)
 * Support assembly of cache control instructions with offset
 * Figure out why immediate getlane causes rendering problems with 3D engine.
