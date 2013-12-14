@@ -1,13 +1,11 @@
 To do:
 * Set -ffreestanding ?
-* llc -debug has been disabled (Needs to be debug or assert build)
 * Support assembly of cache control instructions with offset
 * Figure out why immediate getlane causes rendering problems with 3D engine.
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
 * .org 512 sets ip to invalid address in some cases (eg. blockLoad test).  Probably LLD bug.
 * VectorProcDAGToDAGISel::SelectADDRri checks for add of int<13>.  This does not correspond to the size of the offset field in a memory instruction.  Need to adjust and possibly check for masked and unmasked versions (which have differently sized fields)
 * Move runtime functions like __udivsi3 into a library built in the compiler tree and automatically pulled into linker (basically a lite version of compiler-rt)
-* Should register names start with % or $ to avoid ambiguity with load from label instructions?
 * Add __all intrinsics
 * A setne instruction that has an immediate 0 can be eliminated (optimization)
 * Add VectorProcTargetTransformInfo to enable loop vectorization (more work is needed)
