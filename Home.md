@@ -23,4 +23,3 @@ To do:
 * fmod
 * Handle adde/sube
 * Perhaps create a new vector type specific to this architecture that has more sane behavior around conversions.
-* should the build flag be CMAKE_BUILD_TYPE=Release?
