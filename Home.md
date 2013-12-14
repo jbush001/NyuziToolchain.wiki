@@ -1,10 +1,4 @@
 To do:
-* Support dynamic stack allocation.  Currently fails test because stack is not saved and restored properly.
-<pre>
-  setOperationAction(ISD::DYNAMIC_STACKALLOC, MVT::i32, Expand);
-  setOperationAction(ISD::STACKSAVE, MVT::Other, Expand);
-  setOperationAction(ISD::STACKRESTORE, MVT::Other, Expand);
-</pre>
 * Set -ffreestanding ?
 * llc -debug has been disabled (Needs to be debug or assert build)
 * Support assembly of cache control instructions with offset
