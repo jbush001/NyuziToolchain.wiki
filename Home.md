@@ -15,10 +15,8 @@ To do:
 * Compute capacity of immediate field based on instruction--currently conservatively uses smallest size available.
 * Unresolved PC relative fixup in an assembled module will assert.  Normally, it is up to the linker (not the assembler) to report unknown symbols.  These fixups do not get turned into relocations. 
 * Make global C function symbols start with _ so they don't clash with internal functions (confirmed other versions of clang do this).
-* Make floating point constants not default to double type in Clang (perhaps disable double support entirely).
 * Investigating creating vector of pointers type, represent in builtins/intrinsics <16 x i32*> (http://blog.llvm.org/2011/12/llvm-31-vector-changes.html)
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
 * Unordered comparisions not supported
-* fmod
 * Handle adde/sube
 * Perhaps create a new vector type specific to this architecture that has more sane behavior around conversions.
