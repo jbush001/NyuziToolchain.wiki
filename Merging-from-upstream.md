@@ -11,9 +11,7 @@ git checkout vendor
 
 - Obliterate existing code and sync SVN repositories over the top of it. Remember the revision number
 <pre>
-rm -rf *
-rm .clang-format
-rm .arcconfig
+rm -rf .clang-format .arcconfig *
 svn co http://llvm.org/svn/llvm-project/llvm/trunk .
 svn co http://llvm.org/svn/llvm-project/cfe/trunk tools/clang
 svn co http://llvm.org/svn/llvm-project/lld/trunk tools/lld
@@ -21,8 +19,8 @@ svn co http://llvm.org/svn/llvm-project/lld/trunk tools/lld
 
 - Remove SVN and GIT boogers
 <pre>
-find . -name .svn | xargs rm -rf
-find . -name .gitignore | xargs rm
+find . -type d -name .svn -exec rm -rf {} \;
+find . -type f -name .gitignore -delete
 </pre>
 
 - Check it in 
