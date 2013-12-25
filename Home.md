@@ -1,5 +1,6 @@
 To do:
-* Set -ffreestanding ?
+* Make atomic operations be able to use immediate instructions
+* Set -ffreestanding (what does this do exactly)?
 * Support assembly of cache control instructions with offset
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
 * .org 512 sets ip to invalid address in some cases (eg. blockLoad test).  Probably LLD bug.
