@@ -1,5 +1,4 @@
 To do:
-* Make atomic operations be able to use immediate instructions (add patterns for immediate forms to VectorProcInstrInfo.td and make EmitAtomicBinary check type of operand 2, emitting an immediate form of the instruction if it is a constant)
 * Set -ffreestanding by default?
 * Support assembly of cache control instructions with offset
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
