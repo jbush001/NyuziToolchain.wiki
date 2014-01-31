@@ -8,7 +8,6 @@ To do:
 * Add __all intrinsics for if conditionals
 * A setne instruction that has an immediate 0 can be eliminated (optimization)
 * Add VectorProcTargetTransformInfo to enable loop vectorization (more work is needed)
-* Support 'not' instruction explicitly (currently is xor with 0xffffffff, isn't that one instruction anyway?)
 * Bug (?): LLD puts first segment at a non-zero address
 * Explore using bitcode as object files and enabling link time optimizations (http://llvm.org/docs/LinkTimeOptimization.html)
 * Fix special unary ops (ftoi, itof, reciprocal, sext.8, sext.16): support all instruction formats, add to standard test suite.
