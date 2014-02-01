@@ -1,5 +1,5 @@
 To do:
-* Figure out why commits rolled back in 679526da7aa39d94aaccf5d72c417e3cb1dfe0fa (optimization to use immediates in atomic operations) cause crashes in 3D renderer.  Reapply.
+* When arguments are passed on stack in lower call, they are not actually reserved in the frame and clash with existing stack objects.  Where should these be reserved?
 * Set -ffreestanding by default?
 * Support assembly of cache control instructions with offset
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
