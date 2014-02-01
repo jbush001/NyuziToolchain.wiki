@@ -1,5 +1,5 @@
 To do:
-* When arguments are passed on stack in lower call, they are not actually reserved in the frame and clash with existing stack objects.  Where should these be reserved?
+* When arguments are passed on stack in VectorProcISelLowering::LowerCall, they are not actually reserved in the frame and clash with existing stack objects.  Where should these be reserved?
 * Set -ffreestanding by default?
 * Support assembly of cache control instructions with offset
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
