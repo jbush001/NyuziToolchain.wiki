@@ -1,6 +1,7 @@
 To do:
 * Support stack sizes > 16384 bytes (VectorProcFrameLowering::emitPrologue)
 * ADDE/ADDC/SUBE/SUBC not efficient, use branches, which are unnecessary
+* Support (non-intrinsic) vector comparison operators from C that result in another vector.
 * Support assembly of cache control instructions with offset (more for completeness...)
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
 * VectorProcDAGToDAGISel::SelectADDRri checks for add of int<13>.  This does not correspond to the size of the offset field in a memory instruction.  Need to adjust and possibly check for masked and unmasked versions (which have differently sized fields)
