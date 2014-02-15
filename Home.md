@@ -1,5 +1,5 @@
 To do:
-* Support stack sizes > 16384 bytes (VectorProcFrameLowering::emitPrologue)
+* Support stack sizes > 4096 bytes (VectorProcFrameLowering::emitPrologue).  Note also that assertion in these functions is incorrect (it's checking against 8192).
 * ADDE/ADDC/SUBE/SUBC not efficient, use branches, which are unnecessary
 * Support assembly of cache control instructions with offset (more for completeness...)
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
