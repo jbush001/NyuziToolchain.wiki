@@ -4,9 +4,9 @@ git clone git@github.com:jbush001/LLVM-GPGPU.git llvm_merge
 cd llvm_merge
 </pre>
 
-- Switch to vendor branch
+- Switch to upstream branch
 <pre>
-git checkout vendor
+git checkout upstreawm
 </pre>
 
 - Obliterate existing code and sync SVN repositories over the top of it. Remember the revision number
@@ -32,6 +32,6 @@ git commit -a -m "Merge from upstream, SVN change #xxxxxx"
 - Switch back to master and merge
 <pre>
 git checkout master
-git merge vendor
+git merge upstream
 git diff --name-only --diff-filter=U  # Show list of conflicts
 </pre>
