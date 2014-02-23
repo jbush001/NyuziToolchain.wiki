@@ -1,7 +1,7 @@
 To do:
-* Support stack sizes > 4096 bytes (VectorProcFrameLowering::emitPrologue).  Note also that assertion in these functions is incorrect (it's checking against 8192).
+* Support stack sizes > 8192 bytes (VectorProcFrameLowering::emitPrologue). 
 * ADDE/ADDC/SUBE/SUBC not efficient, use branches, which are unnecessary
-* Support assembly of cache control instructions with offset (more for completeness...)
+* Support assembly of cache control instructions with offset (mostly for completeness...)
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
 * VectorProcDAGToDAGISel::SelectADDRri checks for add of int<13>.  This does not correspond to the size of the offset field in a memory instruction.  Need to adjust and possibly check for masked and unmasked versions (which have differently sized fields)
 * Move runtime functions like __udivsi3 into a library built in the compiler tree and automatically pulled into linker (basically a lite version of compiler-rt)
