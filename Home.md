@@ -1,6 +1,7 @@
 To do:
 * Support stack sizes > 8192 bytes (VectorProcFrameLowering::emitPrologue). 
 * ADDE/ADDC/SUBE/SUBC not efficient, use branches, which are unnecessary
+* Call instruction limits text size to 1MB.  Using low 5 bits of branch for non-conditional branches and making the call offset be a multiple of four would increase this to 64MB.
 * Support assembly of cache control instructions with offset (mostly for completeness...)
 * Doing a block load with a vector pointer register in assembly is silently ignored (treated as scalar): load_v v0, (v1).  Make this flag an error for the wrong type of register.
 * VectorProcDAGToDAGISel::SelectADDRri checks for add of int<13>.  This does not correspond to the size of the offset field in a memory instruction.  Need to adjust and possibly check for masked and unmasked versions (which have differently sized fields)
