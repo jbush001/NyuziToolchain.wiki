@@ -6,7 +6,7 @@ cd llvm_merge
 
 - Switch to upstream branch
 <pre>
-git checkout upstreawm
+git checkout upstream
 </pre>
 
 - Obliterate existing code and sync SVN repositories over the top of it. Remember the revision number
