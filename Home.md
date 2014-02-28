@@ -1,4 +1,5 @@
 To do:
+* Investigate MCLinker instead of LLD: https://code.google.com/p/mclinker/
 * Add whole program tests to ensure large stack frames work correctly.
 * ADDE/ADDC/SUBE/SUBC not efficient, use branches, which are unnecessary
 * Call instruction limits text size to 1MB.  Using low 5 bits of branch for non-conditional branches and making the call offset be a multiple of four would increase this to 64MB.
