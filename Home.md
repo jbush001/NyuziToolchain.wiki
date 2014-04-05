@@ -1,4 +1,5 @@
 To do:
+* Error is not raised for out of range assembly constant
 * Investigate MCLinker instead of LLD: https://code.google.com/p/mclinker/
 * Add whole program tests to ensure large stack frames work correctly.
 * ADDE/ADDC/SUBE/SUBC not efficient, use branches, which are unnecessary
