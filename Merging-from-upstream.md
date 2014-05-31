@@ -26,7 +26,7 @@ find . -type f -name .gitignore -delete
 - Check it in 
 <pre>
 git add .
-git commit -a -m "Merge from upstream, SVN change #xxxxxx"
+git commit -a -m "Pull latest code from upstream, SVN change #xxxxxx"
 </pre>
 
 - Switch back to master and merge
