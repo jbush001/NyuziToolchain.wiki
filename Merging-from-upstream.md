@@ -25,7 +25,7 @@ find . -type f -name .gitignore -delete
 
 - Check it in 
 <pre>
-git add .
+git add --all .
 git commit -a -m "Pull latest code from upstream, SVN change #xxxxxx"
 </pre>
 
