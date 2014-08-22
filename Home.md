@@ -1,4 +1,5 @@
 To do:
+* tests/DebugInfo/missing-abstract-variable.ll fails after latest upstream merge (is this a new test)?
 * Error is not raised for out of range assembly immediate (Found related bug: https://dmz-portal.mips.com/bugz/show_bug.cgi?id=1157)
 * Investigate MCLinker instead of LLD: https://code.google.com/p/mclinker/
 * Add whole program tests to ensure large stack frames work correctly.
