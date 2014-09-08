@@ -1,7 +1,6 @@
 To do:
 * tests/DebugInfo/missing-abstract-variable.ll fails after latest upstream merge (is this a new test)?
 * Error is not raised for out of range assembly immediate (Found related bug: https://dmz-portal.mips.com/bugz/show_bug.cgi?id=1157)
-* Investigate MCLinker instead of LLD: https://code.google.com/p/mclinker/
 * Add whole program tests to ensure large stack frames work correctly.
 * ADDE/ADDC/SUBE/SUBC not efficient, use branches, which are unnecessary
 * Call instruction limits text size to 1MB.  Using low 5 bits of branch for non-conditional branches and making the call offset be a multiple of four would increase this to 64MB (or load function addresses from constant pool)
