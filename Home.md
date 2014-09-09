@@ -11,8 +11,6 @@ To do:
 * Add __all intrinsic for if conditionals.
 * A setne instruction that has an immediate 0 can be eliminated (optimization)
 * Add VectorProcTargetTransformInfo to enable loop vectorization (more work is needed)
-* Bug (?): LLD puts first segment at a non-zero address
-* Explore using bitcode as object files and enabling link time optimizations (http://llvm.org/docs/LinkTimeOptimization.html)
 * Fix special unary ops (ftoi, itof, reciprocal, sext.8, sext.16): support all instruction formats, add to standard test suite.
 * Compute capacity of immediate field based on instruction--currently conservatively uses smallest size available (VectorProcTargetLowering::LowerConstant)
 * Make clang builtins do a little more checking and return errors for invalid arguments instead of asserting in backend.
