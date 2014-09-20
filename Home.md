@@ -1,4 +1,5 @@
 To do:
+* Linker scripts are pretty busted
 * Linker doesn't raise an error if _start is not specified.
 * tests/DebugInfo/missing-abstract-variable.ll fails after latest upstream merge (is this a new test)?
 * Error is not raised for out of range assembly immediate (Found related bug: https://dmz-portal.mips.com/bugz/show_bug.cgi?id=1157)
