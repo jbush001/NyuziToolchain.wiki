@@ -5,6 +5,7 @@ git checkout upstream
 rm -rf .clang-format .arcconfig *
 svn co http://llvm.org/svn/llvm-project/llvm/trunk .
 svn co http://llvm.org/svn/llvm-project/cfe/trunk tools/clang
+svn co http://llvm.org/svn/llvm-project/lldb/trunk tools/lldb
 git clone https://code.google.com/p/mclinker/ tools/mclinker
 rm -rf tools/mclinker/.git
 find . -type d -name .svn -exec rm -rf {} \;
