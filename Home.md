@@ -1,7 +1,5 @@
 To do:
-* Linker crashes when linker scripts are used
 * Linker doesn't raise an error if _start is not specified.
-* ld.mcld always re-links, even when no objects have changed.
 * tests/DebugInfo/missing-abstract-variable.ll fails
 * Error is not raised for out of range assembly immediate (Found related bug: https://dmz-portal.mips.com/bugz/show_bug.cgi?id=1157)
 * Add whole program tests to ensure large stack frames work correctly.
