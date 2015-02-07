@@ -17,4 +17,6 @@ git add --all .
 #git checkout master
 #git merge upstream
 #git diff --name-only --diff-filter=U  # Show list of conflicts
+
+#git diff -w --diff-filter=M upstream..master
 ```
