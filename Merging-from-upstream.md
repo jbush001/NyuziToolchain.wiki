@@ -15,6 +15,7 @@ git add --all .
 
 #git commit -a -m "Pull latest code from upstream, SVN change #xxxxxx"
 #git checkout master
+#git checkout -b mergetemp
 #git merge upstream
 #git diff --name-only --diff-filter=U  # Show list of conflicts
 
