@@ -20,7 +20,6 @@ git add --all .
 
 git commit -a -m "Pull latest code from upstream llvm, lldb, cfe @$SVNREV, mclinker@$GITREV"
 git checkout master
-git checkout -b mergetemp
 git merge upstream
 
 # Show list of conflicts
