@@ -7,8 +7,9 @@ Adding a new intrinsic/built-in function that is accessible from C/C++ requires 
 2. Open NyuziToolchain/tools/clang/lib/CodeGen/CGBuiltin.cpp and look at the function CodeGenFunction::EmitNyuziBuiltinExpr.   Add an entry to the switch statement:
 
         switch (BuiltinID) {
-            ...
             case Nyuzi::BI__builtin_nyuzi_read_control_reg:
+                F = CGM.getIntrinsic(Intrinsic::nyuzi_read_control_reg);
+                break;
 
 3. Edit NyuziToolchain/include/llvm/IR/IntrinsicsNyuzi.td and add a definition of the intrinsic to the LLVM backend
 
