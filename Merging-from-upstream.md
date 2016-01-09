@@ -12,8 +12,6 @@ git clone git@github.com:mclinker/mclinker.git tools/mclinker
 GITREV="$(cd tools/mclinker && git log -n 1 | grep commit | awk -F ' ' '{ print $2 }')"
 rm -rf tools/mclinker/.git
 
-#git checkout -- tools/mclinker
-
 find . -type d -name .svn -exec rm -rf {} \;
 find . -type f -name .gitignore -delete
 git add --all .
