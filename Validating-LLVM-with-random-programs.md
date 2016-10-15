@@ -14,7 +14,9 @@ If this fails, isolate the failure with bugpoint:
 
     bugpoint -llc-safe ~/stress.ll
 
-This will create a file: bugpoint-reduced-simplified.ll
+This will create a file: bugpoint-reduced-simplified.bc. Convert to a readable text file bugpoint-reduced-simplified.ll:
+
+    llvm-dis bugpoint-reduced-simplified.bc 
 
 To see debugging output:
 
