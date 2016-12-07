@@ -1,6 +1,6 @@
 1. Add build directory to path
     
-        export PATH=~/.../NyuziToolchain/build/bin:$PATH
+        export PATH=.../NyuziToolchain/build/bin:$PATH
 
 2. Generate random stream
 
