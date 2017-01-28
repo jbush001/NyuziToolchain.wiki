@@ -17,7 +17,7 @@ The following command shows all modifications I've made to existing files in the
 
 This command shows all new files I've added:
 
-   git diff --name-only --diff-filter=A upstream..master
+    git diff --name-only --diff-filter=A upstream..master
 
 # Other notes
 - [[Adding a new intrinsic function]]   
