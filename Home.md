@@ -15,9 +15,11 @@ The following command shows all modifications I've made to existing files in the
 
     git diff --diff-filter=M upstream..master
 
-This command shows all new files I've added:
+This command lists all new files I've added:
 
     git diff --name-only --diff-filter=A upstream..master
+
+More information about the ABI and programming model is [here](https://github.com/jbush001/NyuziProcessor/wiki/Compiler-ABI)
 
 # Other notes
 - [[Adding a new intrinsic function]]   
