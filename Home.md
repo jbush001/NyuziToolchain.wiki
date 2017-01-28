@@ -1,2 +1,24 @@
+# Repository Organization
+
+The `upstream` branch contains periodic snapshots of the LLVM Subversion source repository (http://llvm.org/svn/llvm-project/), which includes the following projects:
+
+| Name | Upstream path | This repo path |
+|----|----|----|
+| LLVM core | llvm/trunk/ | / |
+| Clang C/C++ compiler | cfe/trunk/ | tools/clang/ | 
+| LLD linker | lld/trunk/ | tools/lld/ |
+| LLDB symbolic debugger | lldb/trunk/ | tools/lldb/ |
+
+These are merged into the `master` branch, which adds the Nyuzi backend, tests, and tools.
+
+The following command shows all modifications I've made to existing files in the LLVM sources. I've tried to keep this diff as small as possible to make merging easier:
+
+    git diff --diff-filter=M upstream..master
+
+This command shows all new files I've added:
+
+   git diff --name-only --diff-filter=A upstream..master
+
+# Other notes
 - [[Adding a new intrinsic function]]   
 - [Backlog](https://trello.com/b/ywPdjo0A/nyuziprocessortasks)
