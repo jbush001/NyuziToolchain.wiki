@@ -4,7 +4,7 @@
 
 2. Generate random stream
 
-        llvm-stress -size 10000 > stress.ll
+        llvm-stress -size 10000 -o stress.ll
      
 3. Run test
 
