@@ -27,7 +27,6 @@ do
       echo "PASS"
   else
       cp stress.ll fail$SEED.ll
-      echo "fail$SEED.ll" >> failure-list.txt
   fi  
 done
 ```
