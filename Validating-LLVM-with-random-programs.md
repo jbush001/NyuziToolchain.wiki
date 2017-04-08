@@ -20,15 +20,14 @@ The following script will run this in a loop:
 while :
 do
   SEED=$((65536*$RANDOM+$RANDOM))
-  FNAME=stress$SEED.ll
-  echo "Test $FNAME"
-  llvm-stress -seed=$SEED -o $FNAME -size=1000
-  llc $FNAME
+  echo "$SEED"
+  llvm-stress -seed=$SEED -o stress.ll -size=1000
+  llc stress.ll
   if [ $? -eq 0 ]; then
-    echo "PASS"
+      echo "PASS"
   else
-      echo "FAIL!"
-      echo $FNAME >> failure-list.txt
+      cp stress.ll fail$SEED.ll
+      echo "fail$SEED.ll" >> failure-list.txt
   fi  
 done
 ```
