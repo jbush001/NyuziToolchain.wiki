@@ -21,12 +21,13 @@ while :
 do
   SEED=$((65536*$RANDOM+$RANDOM))
   echo "$SEED"
-  llvm-stress -seed=$SEED -o stress.ll -size=1000
+  PROGLEN=$(($RANDOM % 2000))
+  llvm-stress -seed=$SEED -o stress.ll -size=$PROGLEN
   llc stress.ll
   if [ $? -eq 0 ]; then
       echo "PASS"
   else
       cp stress.ll fail$SEED.ll
-  fi  
+  fi
 done
 ```
