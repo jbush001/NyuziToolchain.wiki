@@ -23,6 +23,11 @@ do
   echo "$SEED"
   PROGLEN=$(($RANDOM % 2000))
   llvm-stress -seed=$SEED -o stress.ll -size=$PROGLEN
+  if [ $? -ne 0 ]; then
+    echo "llvm-stress failed"
+    exit 1
+  fi
+
   llc stress.ll
   if [ $? -eq 0 ]; then
       echo "PASS"
