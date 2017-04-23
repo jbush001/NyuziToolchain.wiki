@@ -14,3 +14,5 @@ Run:
 ```
 creduce ./reduce-check.py fail1.c
 ```
+
+**Unfortunately, creduce seems happy to create invalid programs with undefined behavior, which aren't helpful in tracking down actual differences**
