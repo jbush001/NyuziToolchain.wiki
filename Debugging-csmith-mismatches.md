@@ -1,0 +1,12 @@
+Install C-Reduce from: https://embed.cs.utah.edu/creduce/
+On mac:
+
+   sudo port install creduce
+
+Create a script to do the check:
+
+https://gist.github.com/jbush001/a6cb4b61f1cfa144cdbc35c6899909e4
+
+Run:
+
+    creduce ./reduce-check.py fail1.c
