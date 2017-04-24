@@ -1,3 +1,5 @@
+In the case where the host compiler produces a different result than Nyuzi (with the former ostensibly being correct).
+
 Install C-Reduce from: https://embed.cs.utah.edu/creduce/
 On mac:
 
