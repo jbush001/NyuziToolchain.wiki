@@ -38,3 +38,8 @@ do
   fi
 done
 ```
+
+The bugpoint program can be used in tandem with llvm-stress to find crashes by trying lots of different optimization options. Unfortunately, it currently returns an error because of a missing target library:
+
+    bugpoint -find-bugs -llc-safe stress.ll 
+    /Users/jeffbush/src/NyuziToolchain/build/bin/ld.lld: error: unable to find library -lm
