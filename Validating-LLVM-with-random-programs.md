@@ -1,3 +1,5 @@
+The 'llvm-stress' utility is a tool included with LLVM that is compiled as part of the normal build. It generates random [LLVM IR](LLVM IR) programs, using information about the target. These programs won't run correctly and can't be checked for correct code generation, but can catch crashes or unsupported IR constructs.
+
 1. Add build directory to path
     
         export PATH=.../NyuziToolchain/build/bin:$PATH
