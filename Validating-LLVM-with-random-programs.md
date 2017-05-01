@@ -1,4 +1,4 @@
-The 'llvm-stress' utility is a tool included with LLVM that is compiled as part of the normal build. It generates random [LLVM IR](LLVM IR) programs, using information about the target. These programs won't run correctly and can't be checked for correct code generation, but can catch crashes or unsupported IR constructs.
+The [llvm-stress](http://llvm.org/docs/CommandGuide/llvm-stress.html) utility is a tool included with LLVM that is compiled as part of the normal build. It generates random [LLVM Intermediate Representation](http://llvm.org/docs/LangRef.html) programs, using information about the target. These programs won't run correctly and can't be checked for correct code generation, but can catch crashes or unsupported IR constructs.
 
 1. Add build directory to path
     
