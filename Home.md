@@ -26,4 +26,3 @@ More information about the ABI and programming model is [here](https://github.co
 
 # Other notes
 - [[Adding a new intrinsic function]]   
-- [Backlog](https://trello.com/b/ywPdjo0A/nyuziprocessortasks)
