@@ -1,3 +1,5 @@
+*Unfortunately, creduce seems happy to create invalid programs with undefined behavior, which aren't helpful in tracking down actual differences*
+
 In the case where the host compiler produces a different result than Nyuzi (with the former ostensibly being correct).
 
 Install C-Reduce from: https://embed.cs.utah.edu/creduce/
@@ -16,5 +18,3 @@ Run:
 ```
 creduce ./reduce-check.py fail1.c
 ```
-
-*Unfortunately, creduce seems happy to create invalid programs with undefined behavior, which aren't helpful in tracking down actual differences*
