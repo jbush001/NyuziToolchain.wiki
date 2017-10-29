@@ -43,3 +43,5 @@ The bugpoint program can be used in tandem with llvm-stress to find crashes by t
 
     bugpoint -find-bugs -llc-safe stress.ll 
     /Users/jeffbush/src/NyuziToolchain/build/bin/ld.lld: error: unable to find library -lm
+
+There are a number of newer utilities for fuzzing parts of LLVM: http://llvm.org/docs/FuzzingLLVM.html
